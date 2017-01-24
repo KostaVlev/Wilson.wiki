@@ -4,17 +4,23 @@
 
 To do
 
+
 ### Company
 
 The ***Company*** is the organization core module. It provides way to keep track of the storehouses, projects and employees.
+
+[Read more...](https://github.com/KostaVlev/Wilson/wiki/Company)
+
 
 ### Storehouse
 
 The ***Storehouse*** module provides way to manage the materials used to complete projects. Each storehouse has project.
 
+
 ### Employees
 
 The ***Employees*** module manages human resources. Working hours, wages, projects, days off. Each employee has projects.
+
 
 ### Projects
 
