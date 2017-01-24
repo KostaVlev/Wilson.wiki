@@ -2,7 +2,9 @@
 
 ## Overview
 
-To do
+***Wilson<sup>TM</sup>*** structure:
+
+![](https://github.com/KostaVlev/Wilson/blob/master/projectRelationChart.jpg)
 
 
 ### Company
