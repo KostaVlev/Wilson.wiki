@@ -1,0 +1,1 @@
+***Wilson***<sup>*TM*</sup> is under [BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause).
