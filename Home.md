@@ -18,16 +18,21 @@ The ***Company*** is the organization core module. It provides way to keep track
 
 The ***Storehouse*** module provides way to manage the materials used to complete projects. Each storehouse has project.
 
+[Read more...](https://github.com/KostaVlev/Wilson/wiki/Storehouse)
+
 
 ### Employees
 
 The ***Employees*** module manages human resources. Working hours, wages, projects, days off. Each employee has projects.
+
+[Read more...](https://github.com/KostaVlev/Wilson/wiki/Employee)
 
 
 ### Projects
 
 The ***Projects*** module provides way to manage projects undertaken by the organization ensuring that the projects will be complete as sooner as possible at lower cost. Each project contains storehouse and employees.
 
+[Read more...](https://github.com/KostaVlev/Wilson/wiki/Project)
 
 ***
 
