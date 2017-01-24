@@ -33,9 +33,3 @@ The ***Employees*** module manages human resources. Working hours, wages, projec
 The ***Projects*** module provides way to manage projects undertaken by the organization ensuring that the projects will be complete as sooner as possible at lower cost. Each project contains storehouse and employees.
 
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Project)
-
-***
-
-
-
-***Wilson***<sup>*TM*</sup> is under [BSD 2-Clause License](http://opensource.org/licenses/BSD-2-Clause).
