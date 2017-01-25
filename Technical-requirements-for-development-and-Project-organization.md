@@ -23,12 +23,12 @@ This is a .Net Core library project and contains all the Entities. It contains s
 
 ### Wilson.Data 
 
-Here are placed all the data related to the database.
+.Net Core Console application project. Here are placed all the data related to the database.
 
 
 ### Wilson.Repositories
 
-Here are placed all the repositories. This project will mirror the Wilson.Core organization.
+.Net Core library project for the repositories. This project will mirror the Wilson.Core organization.
 
 
 ### Wilson.Web
