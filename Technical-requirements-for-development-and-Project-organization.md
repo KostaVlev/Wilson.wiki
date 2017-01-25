@@ -1,5 +1,7 @@
 ## Technical requirements
 
+***Wilson*** is [ASP.Net Core](https://docs.microsoft.com/en-us/aspnet/core/) project.
+
 Minimum system requirements:
  
 * Visual Studio 2015 With Update 3 [Download](https://www.visualstudio.com/downloads/) or higher.
@@ -11,7 +13,7 @@ Minimum system requirements:
 
 The main project directory is **Wilson**. Inside the main directory will be created second directory **Tests** where will be placed all the test projects.
 
-Each project is created in new directory.
+Each project is created in new sub-directory of the main directory.
 
 
 ### Wilson.Core
