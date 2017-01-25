@@ -9,7 +9,7 @@
 
 ### Company
 
-The ***Company*** is the organization core module. It provides way to keep track of the storehouses, projects and employees.
+The ***Company*** is the organization core module. It provides way to keep track of the storehouses, employees and projects. The ***Company*** is customer or vendor.
 
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Company)
 
@@ -23,7 +23,7 @@ The ***Storehouse*** module provides way to manage the materials used to complet
 
 ### Employees
 
-The ***Employees*** module manages human resources. Working hours, wages, projects, days off. Each employee has projects.
+The ***Employees*** module manages human resources. Working hours, wages, projects, days off. Each employee is assigned to projects.
 
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Employee)
 
