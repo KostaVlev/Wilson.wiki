@@ -14,21 +14,21 @@ The main project directory is **Wilson**. Inside the main directory will be crea
 Each project is created in new directory.
 
 
-# Wilson.Core
+### Wilson.Core
 
 This is a .Net Core library project and contains all the Entities. It contains sub-directory for each module where the entities are placed.
 
 
-# Wilson.Data 
+### Wilson.Data 
 
 Here are placed all the data related to the database.
 
 
-# Wilson.Repositories
+### Wilson.Repositories
 
 Here are placed all the repositories. This project will mirror the Wilson.Core organization.
 
 
-# Wilson.Web
+### Wilson.Web
 
 This is a ASP.Net Core MVC project.
