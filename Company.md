@@ -21,9 +21,20 @@ _**Customer** characteristics:_
 * **Offers** - Collection of _**Offers**_ sent to the customer. Each approved _**Offer**_ resulting in _**Contract**_.
 * **Storehouses** - Collection of _**Storehouses**_ where are stored all the bought materials and external services needed to complete the _**Contract**_. Each _**Storehouse**_ is connected to _**Contract**_.
 * **Bills** - Collection of _**Bills**_ _sent_ or _waiting to be send_ to the customer. Once a _**Bill**_ is approved from the customer it resulting in _**Invoice**_.
+* **Info Request** - Info request is send to the customer when the incoming **Query** do not contain enough information to create **Offer**.
 
 
 ### Vendor
+
+The **Vendor** is created when incoming **Invoice** is received. **Vendors** can deliver **_Services_**or _**Materials**_. **Vendors** are rated and **Vendor** with higher rate is more likely to be chosen to make delivery.
+
+_**Vendor** characteristics:_
+* **Turnover** - Represents the total sum of all _**Invoices**_ since the _**Vendor**_ is created.
+* **Last Purchase date** - Represents that last date when materials or service is purchased from the **Vendor**.
+* **Trusted** - If the _**Vendor**_ is marked as _Trusted_ is more likely to be chosen to make delivery.
+* **Categories** - Collection of _**Categories**_ in which the _**Vendor**_ offers _**Materials**_ or/and **_Services_**.
+* **Price Request** - Price request is created when the _**Vendor**_ is asked to offer price for **_Service_** or _**Material**_. If the returned price is approved then _**Order**_ can be placed.
+* **Order** - Order of **_Services_** or _**Materials**_ which will be delivered by the **Vendor**.
 
 
 ***
