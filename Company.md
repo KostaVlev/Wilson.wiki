@@ -6,7 +6,7 @@ _Main **Company** characteristics:_
 * Address - Company/Person main address which is used for Invoicing.
 * Addresses - Collection of addresses for correspondence or deliveries.
 * Email - Company office or Person contact contact address.
-* Phone Numbers - Company office or Person contact contact phone number.
+* Phone Number - Company office or Person contact contact phone number.
 * Contacts - Collection of _**Contacts**_ related to the company who will be handle company correspondence.
 * Invoices - Collection of _**Invoices**_ which can be either _buying_ or _selling_ _**Invoice**_.
 * Contracts - Collection of _**Contracts**_ which can be _customer_ or _vendor_ _**Contract**_. Each _**Contract**_ has scanned signed copy.
