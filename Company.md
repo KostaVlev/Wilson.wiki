@@ -1,14 +1,15 @@
 The **Company** types are two. **Customer** or **Vendor**. When creating **Company** the user can choose between **Customer** or **Vendor** or **_both_**.
 
 _Main **Company** characteristics:_
-* Name
-* Company or Person identification number
-* Addresses
-* Emails
-* Phone Numbers
-* Contacts
-* Invoices
-* Contracts
+* Name - Company name or Person name
+* Id Number - Company or Person identification number
+* Address - Company/Person main address which is used for Invoicing.
+* Addresses - Collection of addresses for correspondence or deliveries.
+* Email - Company office or Person contact contact address.
+* Phone Numbers - Company office or Person contact contact phone number.
+* Contacts - Collection of _**Contacts**_ related to the company who will be handle company correspondence.
+* Invoices - Collection of _**Invoices**_ which can be either _buying_ or _selling_ _**Invoice**_.
+* Contracts - Collection of _**Contracts**_ which can be _customer_ or _vendor_ _**Contract**_. Each _**Contract**_ has scanned signed copy.
 
 
 ### Customer
