@@ -26,7 +26,12 @@ _**Customer** characteristics:_
 
 ### Vendor
 
-The **Vendor** is created when incoming **Invoice** is received. **Vendors** can deliver **_Services_**or _**Materials**_. **Vendors** are rated and **Vendor** with higher rate is more likely to be chosen to make delivery.
+The **Vendor** is created when incoming **Invoice** or _Offer_ is received. **Vendors** can deliver **_Services_**or _**Materials**_. **Vendors** will be represent by **Wilson** to complete _Order_ in the following order:
+
+1. Marked as _Trusted_.
+2. Offered price.
+3. Highest _Turnover_.
+4. Latest _Last Purchase date_.  
 
 _**Vendor** characteristics:_
 * **Turnover** - Represents the total sum of all _**Invoices**_ since the _**Vendor**_ is created.
