@@ -8,3 +8,17 @@ _**Employee** characteristics:_
 * **Phone Numbers** - Additional phone numbers.
 * **Email**
 * **Address** 
+
+
+_**Staff** characteristics:_
+* **Position** - Each _**Employee**_ can occupied one of the following positions _**CEO**_, _**CEO Manager**_, _**Manager**_, _**Accouter**_, _**Accouter Assistant**_, _**Office Employee**_, _**Foreman**_, _**Worker**_.
+* **Department** - Each _**Employee**_ can belong to one of the following departments _**Administration**_, _**Accounting and HR**_, _**Operations**_
+* **Projects** - Collection of assigned _**Projects**_.
+* **Tasks** - Collection of small _**Tasks**_ which have to be completed usually within the day.
+
+_**Contact** characteristics:_
+* **Vendor** - The company who the _**Employee**_ represent.
+
+***
+
+[Return to Home](https://github.com/KostaVlev/Wilson/wiki)
