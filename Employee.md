@@ -1,5 +1,6 @@
 The **Employee** can be **Staff** or **Contact** when related to external organizations. The **Staff** is splitted to **CEO**, **CEO Manager**, **Manager**, **Accouter**, **Accouter Assistant**, **Office Employee**, **Foreman**, **Worker**.
 
+
 _**Employee** characteristics:_
 * **Surname**
 * **Name** - Contains all the names other then the surname.
@@ -15,6 +16,7 @@ _**Staff** characteristics:_
 * **Department** - Each _**Employee**_ can belong to one of the following departments _**Administration**_, _**Accounting and HR**_, _**Operations**_
 * **Projects** - Collection of assigned _**Projects**_.
 * **Tasks** - Collection of small _**Tasks**_ which have to be completed usually within the day.
+
 
 _**Contact** characteristics:_
 * **Vendor** - The company who the _**Employee**_ represent.
