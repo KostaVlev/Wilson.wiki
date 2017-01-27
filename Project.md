@@ -1,3 +1,10 @@
-## Project
+**Project** starts when the company get new **Contract**. Each **Project** has assigned **Employees**, **Storehouse** and **Contract**.
 
-To do
+_**Project** characteristics:_
+* **Contract** - The main _**Contract**_.
+* **Contracts** - Collection of _**Contracts**_ which are additional for the _**Project**_.
+* **Start Date** - Start date for the _**Project**_.
+* **Expected End Date** - The expected end date for the _**Project**_.
+* **Tasks** - Collection of current _**Tasks**_ that have to be completed.
+* **Stages** - Collection of _**Stages**_. The _**Project**_ is divided in smaller parts _**Stage**_.
+* **Progress** - Completing a _**Stage**_ increase the project _**Progress**_. All the _**Stages**_ are forming 100% of the project progress.
