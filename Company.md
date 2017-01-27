@@ -45,6 +45,7 @@ _**Vendor** characteristics:_
 ***
 
 _See also:_
+
 [Helper modules](https://github.com/KostaVlev/Wilson/wiki/Helper-modules)
 
 
