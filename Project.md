@@ -2,6 +2,7 @@
 
 _**Project** characteristics:_
 * **Name**
+* **Address** 
 * **Contract** - The main _**Contract**_.
 * **Contracts** - Collection of _**Contracts**_ which are additional for the _**Project**_.
 * **Start Date** - Start date for the _**Project**_.
