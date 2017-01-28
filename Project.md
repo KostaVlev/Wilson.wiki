@@ -1,6 +1,7 @@
 **Project** starts when the company get new **Contract**. Each **Project** has assigned **Employees**, **Storehouse** and **Contract**.
 
 _**Project** characteristics:_
+* **Name**
 * **Contract** - The main _**Contract**_.
 * **Contracts** - Collection of _**Contracts**_ which are additional for the _**Project**_.
 * **Start Date** - Start date for the _**Project**_.
