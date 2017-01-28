@@ -1,8 +1,8 @@
 **Storehouse** is where are stored all the **Resources** used for a **Project** to be completed. **Resource** can be material, service or any expense that is made for the **Project**.  
 
 _**Storehouse** characteristics:_
-
-to do
+* **Project** - Each _**Storehouse**_ is connected to _**Project**_.
+* **Resources** - Collection of _**Resources**_ used in the _**Project**_.
 
 ***
 
