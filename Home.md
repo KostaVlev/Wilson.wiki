@@ -43,3 +43,10 @@ The ***Projects*** module provides way to manage projects undertaken by the orga
 The ***Inventory*** module provides way to manage the machines, tools and equipment which is in use.
 
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Inventory)
+
+
+### Scheduler
+
+The ***Scheduler*** module is organizing the working times of the **Employees**, keeps track of days off, working hours, projects etc.
+
+[Read more...](https://github.com/KostaVlev/Wilson/wiki/Scheduler)
