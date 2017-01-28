@@ -33,3 +33,10 @@ The ***Employees*** module manages human resources. Working hours, wages, projec
 The ***Projects*** module provides way to manage projects undertaken by the organization ensuring that the projects will be complete as sooner as possible at lower cost. Each project contains storehouse and employees.
 
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Project)
+
+
+### Inventory
+
+The ***Inventory*** module provides way to manage the machines, tools and equipment which is in use.
+
+[Read more...](https://github.com/KostaVlev/Wilson/wiki/Inventory)
