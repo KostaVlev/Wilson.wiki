@@ -4,7 +4,7 @@
 
 ***Wilson<sup>TM</sup>*** structure:
 
-![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/wilson-structure-1.1.png)
+![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/wilson-structure-1.2.png)
 
 ***Wilson<sup>TM</sup>*** work process:
 
