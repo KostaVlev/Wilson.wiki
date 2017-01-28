@@ -6,6 +6,9 @@
 
 ![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/wilson-structure-1.1.png)
 
+***Wilson<sup>TM</sup>*** work process:
+
+![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/wilson-work-process-1.0.png)
 
 ### Company
 
