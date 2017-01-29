@@ -47,7 +47,7 @@ _**Vendor** characteristics:_
 The **Account** company is the base organization.
 
 _**Account** characteristics:_
-* **Users**
+* **Users** - The users who have access to the company.
 
 
 ***
