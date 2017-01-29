@@ -14,10 +14,34 @@ _**Project** characteristics:_
 * **Storehouse** - All the materials and external services used to complete the _**Project**_.
 * **Inventories** - The company machines, instruments, cars and etc which are currently used in the _**Project**_. 
 
+
+# Contract
+The **Contract** can be **Customer Contract** or **Purchase Contract**. **Customer Contract** is usually result of accepted **Offer**.
+
+_**Contract** characteristics:_
+* **Date**
+* **End Date**
+* **Amount**
+* **Html Body** - Gives option of using contract templates.
+* **Scanned Body** - Scanned copy of the _**Contract**_.
+* **Offer** - The _**Offer**_ which is accepted.
+* **Project** - The _**Project**_ which is object of the _**Contract**_.
+
+_**Purchase Contracts** may have not related **Offer** or **Project**!_
+
+_**Purchase Contract** characteristics:_
+* **Vendor**
+* **Account**
+
+_**Customer Contract** characteristics:_
+* **Customer**
+* **Account**
+
 ***
 
 _See also:_
 
+[Company](https://github.com/KostaVlev/Wilson/wiki/Company)
 [Helper modules](https://github.com/KostaVlev/Wilson/wiki/Helper-modules)
 
 
