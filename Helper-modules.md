@@ -38,7 +38,7 @@ to do
 
 ## Users
 
-The users can have as a type one of the [**Employee positions**](https://github.com/KostaVlev/Wilson/wiki/Employee) plus one special type **Admin**. The **Employee** is **not** necessarily **User**.
+The users can have as a type one of the [**Employee positions**](https://github.com/KostaVlev/Wilson/wiki/Employee) plus one special type **Admin** which will define the level of access to the system. The **Employee** is **not** necessarily **User**.
 
 For identity management is used Microsoft Identity Framework.  
 
