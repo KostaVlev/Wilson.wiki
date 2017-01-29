@@ -22,7 +22,7 @@ _**Customer** characteristics:_
 * **Offers** - Collection of _**Offers**_ sent to the customer. Each approved _**Offer**_ resulting in _**Contract**_.
 * **Projects** - Collection of _**Projects**_ which are in progress or have been completed for the customer.
 * **Bills** - Collection of _**Bills**_ _sent_ or _waiting to be send_ to the customer. Once a _**Bill**_ is approved from the customer it resulting in _**Invoice**_.
-* **Info Request** - Info request is send to the customer when the incoming **Query** do not contain enough information to create **Offer**.
+* **Info Requests** - Collection of _**Info Requests**_. Info request is send to the customer when the incoming **Query** do not contain enough information to create **Offer**.
 
 
 ### Vendor
