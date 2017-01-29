@@ -7,6 +7,13 @@ _**Storehouse** characteristics:_
 _**Project Storehouse** characteristics:_
 * **Project** - Each _**Project Storehouse**_ is connected to _**Project**_.
 
+_**Resource** characteristics:_
+* **Name**
+* **Reference Code** - Code provided from the _**Vendor**_. 
+* **Quantity**
+* **Unit** - Measurement unit.
+* **Unit Price** - Buying price.
+
 
 ***
 
