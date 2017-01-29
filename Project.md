@@ -15,7 +15,7 @@ _**Project** characteristics:_
 * **Inventories** - The company machines, instruments, cars and etc which are currently used in the _**Project**_. 
 
 
-# Contract
+### Contract
 The **Contract** can be **Customer Contract** or **Purchase Contract**. **Customer Contract** is usually result of accepted **Offer**.
 
 _**Contract** characteristics:_
