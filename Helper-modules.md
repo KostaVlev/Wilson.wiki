@@ -45,6 +45,7 @@ For identity management is used Microsoft Identity Framework.
 _Additional ***User*** characteristics:_
 * **First Name**
 * **Last Name**
+* **Accounts** - Collection of _**Accounts**_. Base companies to which the _**User**_ has access. 
 
 
 ***
