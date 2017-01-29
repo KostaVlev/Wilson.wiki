@@ -31,9 +31,21 @@ _***Purchase Invoice*** characteristics:_
 
 The **Payment** provides way to keep track of payment made on an **Invoice**.
 
-_***Invoice*** characteristics:_
+_***Payment*** characteristics:_
 
 to do
+
+
+## Users
+
+The users can have as a type one of the [**Employee positions**](https://github.com/KostaVlev/Wilson/wiki/Employee) plus one special type **Admin**. The **Employee** is **not** necessarily **User**.
+
+For identity management is used Microsoft Identity Framework.  
+
+_Additional ***User*** characteristics:_
+* **First Name**
+* **Last Name**
+
 
 ***
 
