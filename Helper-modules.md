@@ -5,7 +5,7 @@
 
 ### Invoice
 
-The ***Invoice*** can be incoming or sell invoice. The incoming ***Invoice*** is connected to ***Storehouse***.
+The ***Invoice*** can be sales or purchase invoice. The ***Invoice*** is connected to ***Storehouse***.
 
 _***Invoice*** characteristics:_ 
 * **Issue date**
@@ -16,9 +16,16 @@ _***Invoice*** characteristics:_
 * **Payed Amount** - Sum of made payments.
 * **Is Payed** - Indicates if the _**Invoice**_ is completely payed.
 * **Payments** - Collection of _**Payments**_.
-* **Seller** - The _**Company**_ who is issuing the _**Invoice**_.
-* **Buyer** - The _**Company**_ who is receiving the _**Invoice**_.
+* **Storehouse**
 
+
+_***Sales Invoice*** characteristics:_ 
+* **Account** - The _**Company**_ who is issuing the _**Invoice**_.
+* **Customer** - The _**Company**_ who is receiving the _**Invoice**_.
+
+_***Purchase Invoice*** characteristics:_ 
+* **Vendor** - The _**Company**_ who is issuing the _**Invoice**_.
+* **Account** - The _**Company**_ who is receiving the _**Invoice**_.
 
 ### Payment
 
