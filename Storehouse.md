@@ -22,10 +22,12 @@ _**Resource** characteristics:_
 **Transfer** is used for transferring **Resources** between **Storehouses**. 
 
 _**Transfer** characteristics:_
+* **Date** - Transfer date.
 * **Resource** - The _**Resource**_ which will be transferred.
 * **From Storehouse** - From which _**Storehouse**_ the _**Resource**_ will be taken.
 * **To Storehouse**- To which _**Storehouse**_ the _**Resource**_ will be send.
 * **Quantity** - The _**Resource**_ quantity which will be send to other _**Storehouse**_.
+* **User** - The _**User**_ who completed the transfer.
 
 
 ***
