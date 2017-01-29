@@ -1,4 +1,4 @@
-In the **Storehouse** are stored **Resources** which wait to be redirected to **Project** or they are returned from a **Project**. The **Project Storehouse** is a **Storehouse** where are all the **Resources** used for a **Project** to be completed. **Resource** can be material, service or any expense that is made for the **Project**. **Project Storehouse** also keep track of all the billed to the customer **Resources**.**Transfer** is used for transferring **Resources** between **Storehouses**. 
+In the **Storehouse** are stored **Resources** which wait to be redirected to **Project** or they are returned from a **Project**. The **Project Storehouse** is a **Storehouse** where are all the **Resources** used for a **Project** to be completed. **Resource** can be material, service or any expense that is made for the **Project**. **Project Storehouse** also keep track of all the billed to the customer **Resources**.
 
 _**Storehouse** characteristics:_
 * **Resources** - Collection of _**Resources**_ used in the _**Project**_.
@@ -6,6 +6,26 @@ _**Storehouse** characteristics:_
 
 _**Project Storehouse** characteristics:_
 * **Project** - Each _**Project Storehouse**_ is connected to _**Project**_.
+
+### Resource
+The **Resource** is material or service used in the process of work to complete a **Project**. 
+
+_**Resource** characteristics:_
+* **Name**
+* **Reference Code** - Core provided by the **Vendor**.
+* **Quantity**
+* **Unit** - Measurement unit.
+* **Unit Price**
+
+
+### Transfer
+**Transfer** is used for transferring **Resources** between **Storehouses**. 
+
+_**Transfer** characteristics:_
+* **Resource** - The _**Resource**_ which will be transferred.
+* **From Storehouse**
+* **To Storehouse**
+* **Quantity**
 
 
 ***
