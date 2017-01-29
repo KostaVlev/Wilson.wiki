@@ -2,7 +2,6 @@ In the **Storehouse** are stored **Resources** which wait to be redirected to **
 
 _**Storehouse** characteristics:_
 * **Resources** - Collection of _**Resources**_ used in the _**Project**_.
-* **Billed Resources** - Collection of _**Resources**_ that are already billed, payed of the customer. 
 * **Transfers** - Collection of _**Transfers**_ which keeps track of the _**Resource**_ path.
 
 _**Project Storehouse** characteristics:_
