@@ -1,4 +1,4 @@
-The **Company** types are three. **Account**, **Customer** or **Vendor**. When creating **Company** the user can choose between **Customer** or **Vendor** or **_both_**. The **Account** company is the base organization.
+The **Company** types are three. **Account**, **Customer** or **Vendor**. When creating **Company** the user can choose between **Customer** or **Vendor** or **_both_**.
 
 _Main **Company** characteristics:_
 * **Name** - Company name or Person name
@@ -42,7 +42,11 @@ _**Vendor** characteristics:_
 * **Price Requests** - Collection of _**Price Requests**_. The Price request is created when the _**Vendor**_ is asked to offer price for **_Service_** or _**Material**_. If the returned price is approved then _**Order**_ can be placed.
 * **Orders** - Collection of _**Orders**_. Order of **_Services_** or _**Materials**_ which will be delivered by the **Vendor**.
 
-_**Vendor** characteristics:_
+
+### Account
+The **Account** company is the base organization.
+
+_**Account** characteristics:_
 * **Users**
 
 
