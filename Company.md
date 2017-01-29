@@ -38,7 +38,7 @@ _**Vendor** characteristics:_
 * **Turnover** - Represents the total sum of all _**Invoices**_ since the _**Vendor**_ is created.
 * **Last Purchase date** - Represents that last date when materials or service is purchased from the **Vendor**.
 * **Trusted** - If the _**Vendor**_ is marked as _Trusted_ is more likely to be chosen to make delivery.
-* **Categories** - Collection of _**Categories**_ in which the _**Vendor**_ offers _**Materials**_ or/and **_Services_**.
+* **Category** - _**Vendor**_ category can be _**Materials**_ or/and **_Services_**.
 * **Price Requests** - Collection of _**Price Requests**_. The Price request is created when the _**Vendor**_ is asked to offer price for **_Service_** or _**Material**_. If the returned price is approved then _**Order**_ can be placed.
 * **Orders** - Collection of _**Orders**_. Order of **_Services_** or _**Materials**_ which will be delivered by the **Vendor**.
 
