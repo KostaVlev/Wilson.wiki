@@ -33,7 +33,9 @@ The **Payment** provides way to keep track of payment made on an **Invoice**.
 
 _***Payment*** characteristics:_
 
-to do
+* **Date** - Date of the _**Payment**_.
+* **Amount** - Payed amount.
+* **Invoice** - The _**Invoice**_ which is payed.
 
 
 ## Users
