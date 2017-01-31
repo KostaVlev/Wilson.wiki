@@ -12,7 +12,7 @@ _**Employee** characteristics:_
 
 
 _**Staff** characteristics:_
-* **Emergency Phone Numbers** - Phone number which will be used in case of emergency.
+* **Emergency Phone Number** - Phone number which will be used in case of emergency.
 * **Emergency Contact** - Name of the person that will be contacted in case of emergency.
 * **Position** - Each _**Employee**_ can occupied one of the following positions _**CEO**_, _**CEO Manager**_, _**Manager**_, _**Accouter**_, _**Accouter Assistant**_, _**Office Employee**_, _**Foreman**_, _**Skilled Worker**_, _**Worker**_.
 * **Department** - Each _**Employee**_ can belong to one of the following departments _**Administration**_, _**Accounting and HR**_, _**Operations**_
