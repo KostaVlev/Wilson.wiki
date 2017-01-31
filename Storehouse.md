@@ -4,6 +4,7 @@ _**Storehouse** characteristics:_
 * **Name**
 * **Resources** - Collection of _**Resources**_ used in the _**Project**_.
 * **Transfers** - Collection of _**Transfers**_ which keeps track of the _**Resource**_ path.
+* **Invoices** - Collection of _**Invoices**_ which are related to the _**Storehouse**_.
 
 _**Project Storehouse** characteristics:_
 * **Project** - Each _**Project Storehouse**_ is connected to _**Project**_.
