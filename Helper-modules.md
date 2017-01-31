@@ -37,6 +37,21 @@ _***Payment*** characteristics:_
 * **Amount** - Payed amount.
 * **Invoice** - The _**Invoice**_ which is payed.
 
+### Order
+
+**Order*** is created when when there is a need of buying materials or services for a ***Project***.
+
+_***Order*** characteristics:_
+
+* **Date** - Creation date.
+* **Expected Delivery Date**
+* **Delivery Date** - Actual delivery date.
+* **Reference** - _**Vendor's**_ reference that helps the _**Vendors**_ to Invoice/Deliver the right materials at the right price.
+* **Incoming Offer** - The incoming _**Vendor's**_ offer.
+* **Status** - The _**Status**_ of the current _**Order**_.
+* **Vendor** - The _**Vendor**_ who will fulfill the _**Order**_.
+* **Project**
+* **User** - The _**User**_ who created the _**Order**_.
 
 ## Users
 
