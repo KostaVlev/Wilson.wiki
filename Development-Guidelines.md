@@ -1,4 +1,4 @@
-### Database Column lengths
+## Database Column lengths
 
 _The first number represents the **minimum** column length, the second **maximum** column length_
 
