@@ -38,15 +38,17 @@ _**Customer Contract** characteristics:_
 * **Account**
 
 _**Project Task** characteristics:_
+* **Label**
 * **Date** - Creation date.
 * **End Date** - Completion date.
 * **Actual End Date** - The Actual completion date.
 * **Is Complete** - Indicates if the task is complete.
-
-* **Html Body** - Gives option of using contract templates.
-* **Scanned Body** - Scanned copy of the _**Contract**_.
-* **Offer** - The _**Offer**_ which is accepted.
+* **Is Active** - Indicates if the task is active or is temporary stopped.
+* **Description** - The _**Project Task**_ description.
+* **Attachments** - Documents related to the **Project Task**.
 * **Project** - The _**Project**_ which is object of the _**Contract**_.
+* **Creator** - The _**Employee**_ who creates the _**Project Task**_.
+* **Employees** - The _**Employees**_ who will work
 
 ***
 
