@@ -5,4 +5,5 @@ _The first number represents the **minimum** and the second **maximum** column l
 * **Names** - 2, 70
 * **First, Middle, Last Name** - 2, 50
 * **Phone Number** - 3, 15
-* **Headlines** - 3, 120
+* **Tilte** - 3, 70
+* **Descriptions** - 70, 900
