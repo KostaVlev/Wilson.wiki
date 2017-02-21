@@ -41,7 +41,7 @@ _**Customer Contract** characteristics:_
 The **Project Tasks** are small task that have to be completed the same day or in short term in order to help the **Project** work to be finished in time.
 
 _**Project Task** characteristics:_
-* **Label**
+* **Headline**
 * **Date** - Creation date.
 * **End Date** - Completion date.
 * **Actual End Date** - The Actual completion date.
