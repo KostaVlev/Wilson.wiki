@@ -8,7 +8,7 @@ _**Project** characteristics:_
 * **Start Date** - Start date for the _**Project**_.
 * **Expected End Date** - The expected end date for the _**Project**_.
 * **End Date** - The End date for the _**Project**_.
-* **Tasks** - Collection of current _**Tasks**_ that have to be completed.
+* **Project Tasks** - Collection of current _**Project Tasks**_ that have to be completed.
 * **Stages** - Collection of _**Stages**_. The _**Project**_ is divided in smaller parts _**Stage**_.
 * **Progress** - Completing a _**Stage**_ increase the project _**Progress**_. All the _**Stages**_ are forming 100% of the project progress.
 * **Storehouse** - All the materials and external services used to complete the _**Project**_.
