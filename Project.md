@@ -26,16 +26,19 @@ _**Contract** characteristics:_
 * **Scanned Body** - Scanned copy of the _**Contract**_.
 * **Offer** - The _**Offer**_ which is accepted.
 * **Project** - The _**Project**_ which is object of the _**Contract**_.
+* **Account** - The Organization.
 
-_**Purchase Contracts** may have not related **Offer** or **Project**!_
+_**Purchase Contracts** may have not be related **Offer** or **Project**!_
 
 _**Purchase Contract** characteristics:_
 * **Vendor**
-* **Account**
 
 _**Customer Contract** characteristics:_
 * **Customer**
-* **Account**
+
+
+### Project Task
+The **Project Tasks** are small task that have to be completed the same day or in short term in order to help the **Project** work to be finished in time.
 
 _**Project Task** characteristics:_
 * **Label**
