@@ -52,7 +52,6 @@ _**Project Task** characteristics:_
 * **Project** - The _**Project**_ which is object of the _**Contract**_.
 * **Creator** - The _**Employee**_ who creates the _**Project Task**_.
 * **Employees** - The _**Employees**_ who are responsible for the the current _**Project Task**_.
-***
 
 _See also:_
 
