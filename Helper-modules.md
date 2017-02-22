@@ -69,6 +69,7 @@ _Additional ***User*** characteristics:_
 The ***Attachment*** is a file which will be uploaded to the database.
 
 _***Attachment*** characteristics:_
+* **Name**
 * **File** - The file which will be uploaded.
 
 
