@@ -7,3 +7,4 @@ _The first number represents the **minimum** and the second **maximum** column l
 * **Phone Number** - 3, 15
 * **Tilte** - 3, 70
 * **Descriptions** - 70, 900
+* **Texts** - 70, 900
