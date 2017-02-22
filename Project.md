@@ -60,6 +60,7 @@ _**Project Task** characteristics:_
 The **Reports** are created by the ***Employees*** report the work progress.
 
 _**Report** characteristics:_
+* **Title**
 * **Text** - The text of the _***Report***_.
 * **Date** - Creation date.
 * **Creator** - The _**Employee**_ who creates the _**Report**_.
