@@ -53,6 +53,14 @@ _**Project Task** characteristics:_
 * **Creator** - The _**Employee**_ who creates the _**Project Task**_.
 * **Employees** - The _**Employees**_ who are responsible for the the current _**Project Task**_.
 
+### Report
+The **Reports** are created by the ***Employees*** report the work progress.
+
+_**Project Task** characteristics:_
+* **Text** - The text of the _***Report***_.
+* **Date** - Creation date.
+* **Creator** - The _**Employee**_ who creates the _**Project Task**_.
+
 
 ***
 
