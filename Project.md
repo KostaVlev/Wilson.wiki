@@ -63,6 +63,7 @@ _**Report** characteristics:_
 * **Title**
 * **Text** - The text of the _***Report***_.
 * **Date** - Creation date.
+* **Edit Date** - Date when the _***Report***_ was edited.
 * **Creator** - The _**Employee**_ who creates the _**Report**_.
 
 ### Stage - TO DO
