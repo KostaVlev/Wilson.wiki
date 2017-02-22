@@ -12,7 +12,9 @@ _**Project** characteristics:_
 * **Stages** - Collection of _**Stages**_. The _**Project**_ is divided in smaller parts _**Stage**_.
 * **Progress** - Completing a _**Stage**_ increase the project _**Progress**_. All the _**Stages**_ are forming 100% of the project progress.
 * **Storehouse** - All the materials and external services used to complete the _**Project**_.
-* **Inventories** - The company machines, instruments, cars and etc which are currently used in the _**Project**_. 
+* **Inventories** - The company machines, instruments, cars and etc which are currently used in the _**Project**_.
+* **Project Staff** - The _**Employees**_ who work on the current _**Project**_. 
+* **Reports** - Reports from the assigned _**Employees**_.
 
 
 ### Contract
@@ -52,6 +54,7 @@ _**Project Task** characteristics:_
 * **Project** - The _**Project**_ which is object of the _**Contract**_.
 * **Creator** - The _**Employee**_ who creates the _**Project Task**_.
 * **Employees** - The _**Employees**_ who are responsible for the the current _**Project Task**_.
+* **Reports** - Reports from the assigned _**Employees**_.
 
 ### Report
 The **Reports** are created by the ***Employees*** report the work progress.
