@@ -56,10 +56,16 @@ _**Project Task** characteristics:_
 ### Report
 The **Reports** are created by the ***Employees*** report the work progress.
 
-_**Project Task** characteristics:_
+_**Report** characteristics:_
 * **Text** - The text of the _***Report***_.
 * **Date** - Creation date.
-* **Creator** - The _**Employee**_ who creates the _**Project Task**_.
+* **Creator** - The _**Employee**_ who creates the _**Report**_.
+
+### Stage - TO DO
+The **Stage** are created by the ***Employees*** report the work progress.
+
+_**Stage** characteristics:_
+* **Project** - The text of the _***Report***_.
 
 
 ***
