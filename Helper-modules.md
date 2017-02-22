@@ -65,6 +65,13 @@ _Additional ***User*** characteristics:_
 * **Accounts** - Collection of _**Accounts**_. Base companies to which the _**User**_ has access. 
 
 
+## Attachment
+The ***Attachment*** is a file which will be uploaded to the database.
+
+_***Attachment*** characteristics:_
+* **File** - The file which will be uploaded.
+
+
 ***
 
 [Return to Home](https://github.com/KostaVlev/Wilson/wiki)
