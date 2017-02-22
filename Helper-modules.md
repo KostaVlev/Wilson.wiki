@@ -39,7 +39,7 @@ _***Payment*** characteristics:_
 
 ### Order
 
-**Order*** is created when when there is a need of buying materials or services for a ***Project***.
+***Order*** is created when when there is a need of buying materials or services for a ***Project***.
 
 _***Order*** characteristics:_
 
