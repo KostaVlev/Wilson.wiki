@@ -104,6 +104,7 @@ _**Info Request** characteristics:_
 * **Title**
 * **Description**
 * **Date** - The date when the _**Info request**_ is created.
+* **Has Response** - Indicates if the **Info Request** has response.
 * **Response** - The _**Response**_ from _**Customer**_ or _**Vendor**_.
 * **Offer** - The _**Offer**_ related to the _**Info request**_.
 * **Query** - The _**Query**_ related to the _**Info request**_.
