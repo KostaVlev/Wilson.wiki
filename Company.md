@@ -116,6 +116,12 @@ _**Info Request** characteristics:_
 * **Staff** - The _**Employee**_ who sent the _**Info request**_.
 * **Attachments** - Documents related to the _**Info request**_.
 
+## Response
+
+**Response** can be response for **Incoming Query** or **Outgoing Query**. The **Response** contains information which clarifies the query and makes it possible an **Offer** to be send to the **Customer** or **Order** to be send to the **Vendor**. 
+
+_**Response** characteristics:_
+to do
 
 ***
 
