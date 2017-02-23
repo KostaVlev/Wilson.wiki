@@ -81,14 +81,20 @@ _**Customer Contract** characteristics:_
 
 ## Query
 
-**Query** is created when **Customer** is asking for **Project** to be priced. If the information in the **Query** is not enough for making **Offer**, a **Info Request** have to be send back to the **Customer** to complete the information about his **Project**.
+**Query** can be **Incoming Query** or **Outgoing Query**. The  **Incoming Query** is created when **Customer** is asking for **Project** to be priced. If the information in the **Query** is not enough for making **Offer**, a **Info Request** have to be send back to the **Customer** to complete the information about his **Project**. The **Outgoing Query** is used to ask **Vendor** for deliveries or services.
 
 _**Query** characteristics:_
-* **Customer** - The _**Customer**_ who is sending the the _**Query**_.
 * **Attachments** - Documents related to the _**Customer**_ _**Query**_, bill of quantities, drownings etc.
 * **Description** - Description of the _**Query**_ and special requirements.
 * **Account** - The organization.
+
+_**Incoming Query** characteristics:_
+* **Customer** - The _**Customer**_ who is sending the the _**Query**_.
 * **Received At** - The date when the _**Query**_  is received.
+
+_**Outgoing Query** characteristics:_
+* **Vendor** - The _**Vendor**_ to whom the _**Query**_ is sent.
+* **Sent At** - The date when the _**Query**_  is sent.
 
 ***
 
