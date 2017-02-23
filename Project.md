@@ -66,7 +66,7 @@ _**Report** characteristics:_
 * **Edit Date** - Date when the _***Report***_ was edited.
 * **Creator** - The _**Employee**_ who creates the _**Report**_.
 
-### Stage - TO DO
+### Stage
 The **Stage** are created by the ***Employees*** report the work progress.
 
 _**Stage** characteristics:_
