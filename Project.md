@@ -9,7 +9,6 @@ _**Project** characteristics:_
 * **Expected End Date** - The expected end date for the _**Project**_.
 * **End Date** - The End date for the _**Project**_.
 * **Project Tasks** - Collection of current _**Project Tasks**_ that have to be completed.
-* **Stages** - Collection of _**Stages**_. The _**Project**_ is divided in smaller parts _**Stage**_.
 * **Progress** - Completing a _**Stage**_ increase the project _**Progress**_. All the _**Stages**_ are forming 100% of the project progress.
 * **Storehouse** - All the materials and external services used to complete the _**Project**_.
 * **Inventories** - The company machines, instruments, cars and etc which are currently used in the _**Project**_.
@@ -65,12 +64,6 @@ _**Report** characteristics:_
 * **Date** - Creation date.
 * **Edit Date** - Date when the _***Report***_ was edited.
 * **Creator** - The _**Employee**_ who creates the _**Report**_.
-
-### Stage
-The **Stage** are created by the ***Employees*** report the work progress.
-
-_**Stage** characteristics:_
-* **Project** - The text of the _***Report***_.
 
 
 ***
