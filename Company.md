@@ -120,10 +120,12 @@ _**Info Request** characteristics:_
 
 ## Response
 
-**Response** can be response for **Incoming Query** or **Outgoing Query**. The **Response** contains information which clarifies the query and makes it possible an **Offer** to be send to the **Customer** or **Order** to be send to the **Vendor**. 
+**Response** can be response for **Info Request** or **Outgoing Query**. The **Response** contains information which clarifies the query and makes it possible an **Offer** to be send to the **Customer** or **Order** to be send to the **Vendor**. 
 
 _**Response** characteristics:_
-to do
+* **Title**
+* **Message** - The **Response** message.
+* **Attachments** - Related documents.
 
 ***
 
