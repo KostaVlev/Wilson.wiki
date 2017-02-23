@@ -1,3 +1,5 @@
+## Company
+
 The **Company** types are three. **Account**, **Customer** or **Vendor**. When creating **Company** the user can choose between **Customer** or **Vendor** or **_both_**.
 
 _Main **Company** characteristics:_
