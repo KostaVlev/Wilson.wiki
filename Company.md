@@ -79,6 +79,15 @@ _**Purchase Contract** characteristics:_
 _**Customer Contract** characteristics:_
 * **Customer**
 
+## Query
+
+**Query** is created when **Customer** is asking for **Project** to be priced. If the information in the **Query** is not enough for making **Offer**, a **Info Request** have to be send back to the **Customer** to complete the information about his **Project**.
+
+_**Query** characteristics:_
+* **Customer** - The _**Customer**_ who is sending the the _**Query**_.
+* **Attachments** - Documents related to the _**Customer**_ _**Query**_, bill of quantities, drownings etc.
+* **Description** - Description of the _**Query**_ and special requirements.
+* **Account** - The organization.
 
 ***
 
