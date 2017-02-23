@@ -14,7 +14,9 @@ _Additional ***User*** characteristics:_
 The ***Attachment*** is a file which will be uploaded to the database.
 
 _***Attachment*** characteristics:_
-* **Name**
+* **Name** - The file name
+* **Extension** - The file extention
+* **Upload Date** - The date when the file is uploaded.
 * **File** - The file which will be uploaded.
 
 
