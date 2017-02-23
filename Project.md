@@ -15,29 +15,6 @@ _**Project** characteristics:_
 * **Project Staff** - The _**Employees**_ who work on the current _**Project**_. 
 * **Reports** - Reports from the assigned _**Employees**_.
 
-
-### Contract
-The **Contract** can be **Customer Contract** or **Purchase Contract**. **Customer Contract** is usually result of accepted **Offer**.
-
-_**Contract** characteristics:_
-* **Date**
-* **End Date**
-* **Amount**
-* **Html Body** - Gives option of using contract templates.
-* **Scanned Body** - Scanned copy of the _**Contract**_.
-* **Offer** - The _**Offer**_ which is accepted.
-* **Project** - The _**Project**_ which is object of the _**Contract**_.
-* **Account** - The Organization.
-
-_**Purchase Contracts** may have not be related **Offer** or **Project**!_
-
-_**Purchase Contract** characteristics:_
-* **Vendor**
-
-_**Customer Contract** characteristics:_
-* **Customer**
-
-
 ### Project Task
 The **Project Tasks** are small task that have to be completed the same day or in short term in order to help the **Project** work to be finished in time.
 
