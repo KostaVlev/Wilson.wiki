@@ -18,6 +18,7 @@ _**Staff** characteristics:_
 * **Department** - Each _**Employee**_ can belong to one of the following departments _**Administration**_, _**Accounting and HR**_, _**Operations**_
 * **Projects** - Collection of assigned _**Projects**_.
 * **Tasks** - Collection of small _**Tasks**_ which have to be completed usually within the day.
+* **Queries** - Collection of _**Queries**_ which have been received by the _**Employee**_.
 
 
 _**Contact** characteristics:_
