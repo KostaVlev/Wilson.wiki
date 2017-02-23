@@ -1,3 +1,5 @@
+## Employee
+
 The **Employee** can be **Staff** or **Contact** when related to external organizations. The **Staff** is splitted to **CEO**, **CEO Manager**, **Manager**, **Accouter**, **Accouter Assistant**, **Office Employee**, **Foreman**, _**Skilled Worker**_, **Worker**.
 
 
@@ -10,6 +12,7 @@ _**Employee** characteristics:_
 * **Email**
 * **Address** 
 
+## Staff
 
 _**Staff** characteristics:_
 * **Emergency Phone Number** - Phone number which will be used in case of emergency.
@@ -20,6 +23,7 @@ _**Staff** characteristics:_
 * **Tasks** - Collection of small _**Tasks**_ which have to be completed usually within the day.
 * **Queries** - Collection of _**Queries**_ which have been received by the _**Employee**_.
 
+## Contact
 
 _**Contact** characteristics:_
 * **Vendor** - The company who the _**Employee**_ represent.
