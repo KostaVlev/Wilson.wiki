@@ -88,6 +88,7 @@ _**Query** characteristics:_
 * **Attachments** - Documents related to the _**Customer**_ _**Query**_, bill of quantities, drownings etc.
 * **Description** - Description of the _**Query**_ and special requirements.
 * **Account** - The organization.
+* **Received At** - The date when the _**Query**_  is received.
 
 ***
 
