@@ -53,7 +53,8 @@ _**Account** characteristics:_
 * **Users** - The users who have access to the company.
 
 
-### Contract
+## Contract
+
 The **Contract** can be **Customer Contract** or **Purchase Contract**. **Customer Contract** is usually result of accepted **Offer**.
 
 _**Contract** characteristics:_
@@ -66,10 +67,14 @@ _**Contract** characteristics:_
 * **Project** - The _**Project**_ which is object of the _**Contract**_.
 * **Account** - The Organization.
 
+### Purchase Contracts
+
 _**Purchase Contracts** may have not be related **Offer** or **Project**!_
 
 _**Purchase Contract** characteristics:_
 * **Vendor**
+
+###Customer Contract
 
 _**Customer Contract** characteristics:_
 * **Customer**
