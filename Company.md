@@ -51,6 +51,28 @@ _**Account** characteristics:_
 * **Users** - The users who have access to the company.
 
 
+### Contract
+The **Contract** can be **Customer Contract** or **Purchase Contract**. **Customer Contract** is usually result of accepted **Offer**.
+
+_**Contract** characteristics:_
+* **Date**
+* **End Date**
+* **Amount**
+* **Html Body** - Gives option of using contract templates.
+* **Attachments** - Scanned copies of the _**Contracts**_.
+* **Offer** - The _**Offer**_ which is accepted.
+* **Project** - The _**Project**_ which is object of the _**Contract**_.
+* **Account** - The Organization.
+
+_**Purchase Contracts** may have not be related **Offer** or **Project**!_
+
+_**Purchase Contract** characteristics:_
+* **Vendor**
+
+_**Customer Contract** characteristics:_
+* **Customer**
+
+
 ***
 
 _See also:_
