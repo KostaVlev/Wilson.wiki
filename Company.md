@@ -88,9 +88,14 @@ _**Query** characteristics:_
 * **Description** - Description of the _**Query**_ and special requirements.
 * **Account** - The organization.
 
+### Incoming Query
+
 _**Incoming Query** characteristics:_
 * **Customer** - The _**Customer**_ who is sending the the _**Query**_.
 * **Received At** - The date when the _**Query**_  is received.
+
+
+### Outgoing Query
 
 _**Outgoing Query** characteristics:_
 * **Vendor** - The _**Vendor**_ to whom the _**Query**_ is sent.
