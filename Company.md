@@ -100,6 +100,8 @@ _**Incoming Query** characteristics:_
 _**Outgoing Query** characteristics:_
 * **Vendor** - The _**Vendor**_ to whom the _**Query**_ is sent.
 * **Sent At** - The date when the _**Query**_  is sent.
+* **Has Response** - Indicates if the query has response.
+* **Response** - The returned response from the _**Vendor**_.
 
 ## Info Request
 
