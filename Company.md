@@ -96,6 +96,21 @@ _**Outgoing Query** characteristics:_
 * **Vendor** - The _**Vendor**_ to whom the _**Query**_ is sent.
 * **Sent At** - The date when the _**Query**_  is sent.
 
+## Info Request
+
+**Info Request** can be send to **Customer** or **Vendor** to clarify information required for **Incoming Query** or **Outgoing Query**.
+
+_**Info Request** characteristics:_
+* **Title**
+* **Description**
+* **Date** - The date when the _**Info request**_ is created.
+* **Response** - The _**Response**_ from _**Customer**_ or _**Vendor**_.
+* **Offer** - The _**Offer**_ related to the _**Info request**_.
+* **Query** - The _**Query**_ related to the _**Info request**_.
+* **Staff** - The _**Employee**_ who sent the _**Info request**_.
+* **Attachments** - Documents related to the _**Info request**_.
+
+
 ***
 
 _See also:_
