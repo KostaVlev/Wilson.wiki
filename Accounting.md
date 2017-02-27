@@ -8,6 +8,7 @@
 The ***Invoice*** can be sales or purchase invoice. The ***Invoice*** is connected to ***Storehouse***.
 
 _***Invoice*** characteristics:_ 
+* **Invoice Type** - Determines the _**Invoice**_ type - Invoice, Proforma Invoice, Credit Note etc. 
 * **Issue date**
 * **Date of Payment** - The date when the _**Invoice**_ is completely payed.
 * **VAT** - VAT percentage.
