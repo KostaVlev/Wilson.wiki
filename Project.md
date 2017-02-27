@@ -14,6 +14,7 @@ _**Project** characteristics:_
 * **Inventories** - The company machines, instruments, cars and etc which are currently used in the _**Project**_.
 * **Project Staff** - The _**Employees**_ who work on the current _**Project**_. 
 * **Reports** - Reports from the assigned _**Employees**_.
+* **Bills** - Collection of the _**Bills**_ issued for the _**Project**_.
 
 ### Project Task
 The **Project Tasks** are small task that have to be completed the same day or in short term in order to help the **Project** work to be finished in time.
