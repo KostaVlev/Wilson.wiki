@@ -22,7 +22,7 @@ _Main **Company** characteristics:_
 The **Customer** is created when is received **Query**. The **Customer** can be _organization_ or _person_. 
 
 _**Customer** characteristics:_
-* **Queries** - Collection of incoming _**Queries**_ from customer. If the _**Query**_ contains the necessary information it resulting in **_Offer_**. Otherwise a _**InfoRequest**_ is send back to the customer to provide more information.
+* **Queries** - Collection of _**Incoming Queries**_ from customer. If the _**Query**_ contains the necessary information it resulting in **_Offer_**. Otherwise a _**Info Request**_ is send back to the customer to provide more information.
 * **Projects** - Collection of _**Projects**_ which are in progress or have been completed for the customer.
 * **Bills** - Collection of _**Bills**_ _sent_ or _waiting to be send_ to the customer. Once a _**Bill**_ is approved from the customer it resulting in _**Invoice**_.
 * **Info Requests** - Collection of _**Info Requests**_. Info request is send to the customer when the incoming **Query** do not contain enough information to create **Offer**.
@@ -30,7 +30,7 @@ _**Customer** characteristics:_
 
 ### Vendor
 
-The **Vendor** is created when incoming **Invoice** or _Offer_ is received. **Vendors** can deliver **_Services_**or _**Materials**_. **Vendors** will be represent by **Wilson** to complete _Order_ in the following order:
+The **Vendor** is created when incoming **Invoice** or _Offer_ is received. **Vendors** can deliver **_Services_** or _**Materials**_. **Vendors** will be rated by **Wilson** to complete _Order_ in the following order:
 
 1. Marked as _Trusted_.
 2. Offered price.
