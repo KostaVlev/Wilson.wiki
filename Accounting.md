@@ -19,10 +19,14 @@ _***Invoice*** characteristics:_
 * **Payments** - Collection of _**Payments**_.
 * **Storehouse**
 
+### Sales Invoice
 
 _***Sales Invoice*** characteristics:_ 
+* **Bill** - The _**Bill**_ for which the _**Invoice**_ is issued.
 * **Account** - The _**Company**_ who is issuing the _**Invoice**_.
 * **Customer** - The _**Company**_ who is receiving the _**Invoice**_.
+
+### Purchase Invoice
 
 _***Purchase Invoice*** characteristics:_ 
 * **Vendor** - The _**Company**_ who is issuing the _**Invoice**_.
