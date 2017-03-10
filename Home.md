@@ -10,34 +10,34 @@
 
 ![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/wilson-work-process-1.0.png)
 
-### Company
+## Company
 
 The ***Company*** is the organization core module. It provides way to menage all the processes in the Company.
 
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Company)
 
-### Accounting
+## Accounting
 
 The ***Accounting*** provides basic functionalities to keep track of incoming, outgoing Invoices and payments. 
 
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Accounting)
 
 
-### Projects
+## Projects
 
 The ***Projects*** module is managing the Company projects.
 
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Project)
 
 
-### Inventory
+## Inventory
 
 The ***Inventory*** module provides way to manage the machines, tools and equipment which are in use.
 
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Inventory)
 
 
-### Scheduler
+## Scheduler
 
 The ***Scheduler*** module is organizing the working times of the Employees, keeps track of days off, working hours, projects etc.
 
