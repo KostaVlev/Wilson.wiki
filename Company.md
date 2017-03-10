@@ -159,7 +159,7 @@ _**Contact** characteristics:_
 
 In the **Storehouse** are stored **Resources** which wait to be redirected to **Project** or they are returned from a **Project**. The **Project Storehouse** is a **Storehouse** where are all the **Resources** used for a **Project** to be completed. **Resource** can be material, service or any expense that is made for the **Project**. **Project Storehouse** also keep track of all the billed to the customer **Resources**.
 
-### Storehouse
+## Storehouse
 
 _**Storehouse** characteristics:_
 * **Name**
@@ -170,7 +170,7 @@ _**Storehouse** characteristics:_
 _**Project Storehouse** characteristics:_
 * **Project** - Each _**Project Storehouse**_ is connected to _**Project**_.
 
-## Resource
+### Resource
 The **Resource** is material or service used in the process of work to complete a **Project**. 
 
 _**Resource** characteristics:_
@@ -181,7 +181,7 @@ _**Resource** characteristics:_
 * **Unit Price**
 
 
-## Transfer
+### Transfer
 **Transfer** is used for transferring **Resources** between **Storehouses**. 
 
 _**Transfer** characteristics:_
