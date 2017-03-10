@@ -50,6 +50,14 @@ This is a .Net Core library project and contains all the Entities.
 
 .Net Core library project. Here is placed all the data related to the database creating and access.
 
+### Inventory
+#### Wilson.Inventory.Core
+
+This is a .Net Core library project and contains all the Entities.
+
+#### Wilson.Inventory.Data 
+
+.Net Core library project. Here is placed all the data related to the database creating and access.
 
 ### Web
 #### Wilson.Web
