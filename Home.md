@@ -8,7 +8,7 @@
 
 ***Wilson<sup>TM</sup>*** work process:
 
-To do
+![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/wilson-work-process-1.0.png)
 
 ### Company
 
