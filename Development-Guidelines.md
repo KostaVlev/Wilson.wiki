@@ -87,3 +87,14 @@ public void AddItem(Item item, Price price)
     ....
 }
 ````
+
+***
+
+_See also:_
+
+[Technical requirements](https://github.com/KostaVlev/Wilson/wiki/Technical-requirements-for-development-and-Project-organization)
+
+
+***
+
+[Return to Home](https://github.com/KostaVlev/Wilson/wiki)
