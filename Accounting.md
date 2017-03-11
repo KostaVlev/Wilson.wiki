@@ -57,3 +57,14 @@ _***Order*** characteristics:_
 * **Vendor** - The _**Vendor**_ who will fulfill the _**Order**_.
 * **Project**
 * **User** - The _**User**_ who created the _**Order**_.
+
+***
+
+_See also:_
+
+[Helper modules](https://github.com/KostaVlev/Wilson/wiki/Helper-modules)
+
+
+***
+
+[Return to Home](https://github.com/KostaVlev/Wilson/wiki)
