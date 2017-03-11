@@ -9,9 +9,9 @@ If there is a agreement for delayed payment a track of ***Payments*** have to be
 To keep organized all the materials and services which we call ***Items*** coming in the company with incoming ***Invoices*** are spited in ***Storehouses*** which are connected to certain ***Projects***   
 
 
-### Most significant Accounting objects 
+## Most significant Accounting objects 
 
-## Invoice
+### Invoice
 
 _***Invoice*** characteristics:_ 
 * **Number** - The invoice number. 
