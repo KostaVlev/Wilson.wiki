@@ -22,10 +22,13 @@ _***Invoice*** characteristics:_
 * **Date Of Payment** - The _**Invoice**_ pay off date.
 * **Days Of Delayed Payment** - Number of days.
 * **VAT** - VAT percentage.
-* **VAT** - VAT percentage.
-* **VAT** - VAT percentage.
-* **VAT** - VAT percentage.
-
+* **Sub Total** - Sum of the prices of the Invoice items.
+* **Vat Amount** - The VAT amount.
+* **Total** - The _**Invoice**_ total.
+* **Payed Amount** - The amount of the total that is payed.
+* **Is Payed** - Indicates if the _**Invoice**_ is payed off.
+* **Buyer Id** - The company which is the Buyer.
+* **Seller Id** - The company which is the Seller.
 
 
 
