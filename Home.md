@@ -10,7 +10,7 @@
 
 ![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/wilson-work-process-1.0.png)
 
-## Company
+## Companies
 
 The ***Company*** is the organization core module. It provides way to menage all the processes in the Company.
 
@@ -30,7 +30,7 @@ The ***Projects*** module is managing the Company projects.
 [Read more...](https://github.com/KostaVlev/Wilson/wiki/Project)
 
 
-## Inventory
+## Inventories
 
 The ***Inventory*** module provides way to manage the machines, tools and equipment which are in use.
 
