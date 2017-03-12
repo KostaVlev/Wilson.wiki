@@ -8,6 +8,7 @@ _The first number represents the **minimum** and the second **maximum** column l
 * **Tilte** - 3, 70
 * **Descriptions** - 70, 900
 * **Texts** - 70, 900
+* **Project Name** - 2, 900
 
 ## Coding style
 
