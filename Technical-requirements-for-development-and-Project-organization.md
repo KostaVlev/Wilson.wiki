@@ -24,11 +24,11 @@ This is a .Net Core library project and contains all the Entities.
 .Net Core library project. Here is placed all the data related to the database creating and access.
 
 ### Company
-#### Wilson.Company.Core
+#### Wilson.Companies.Core
 
 This is a .Net Core library project and contains all the Entities.
 
-#### Wilson.Company.Data 
+#### Wilson.Companies.Data 
 
 .Net Core library project. Here is placed all the data related to the database creating and access.
 
@@ -42,20 +42,20 @@ This is a .Net Core library project and contains all the Entities.
 .Net Core library project. Here is placed all the data related to the database creating and access.
 
 ### Scheduler
-#### Wilson.Scheduler.Core
+#### Wilson.Schedulers.Core
 
 This is a .Net Core library project and contains all the Entities.
 
-#### Wilson.Scheduler.Data 
+#### Wilson.Schedulers.Data 
 
 .Net Core library project. Here is placed all the data related to the database creating and access.
 
 ### Inventory
-#### Wilson.Inventory.Core
+#### Wilson.Inventories.Core
 
 This is a .Net Core library project and contains all the Entities.
 
-#### Wilson.Inventory.Data 
+#### Wilson.Inventories.Data 
 
 .Net Core library project. Here is placed all the data related to the database creating and access.
 
