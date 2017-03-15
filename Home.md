@@ -14,7 +14,7 @@
 
 The ***Company*** is the organization core module. It provides way to menage all the processes in the Company.
 
-[Read more...](https://github.com/KostaVlev/Wilson/wiki/Company)
+[Read more...](https://github.com/KostaVlev/Wilson/wiki/Companies)
 
 ## Accounting
 
