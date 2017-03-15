@@ -27,7 +27,7 @@ The ***Accounting*** provides basic functionalities to keep track of incoming, o
 
 The ***Projects*** module is managing the Company projects.
 
-[Read more...](https://github.com/KostaVlev/Wilson/wiki/Project)
+[Read more...](https://github.com/KostaVlev/Wilson/wiki/Projects)
 
 
 ## Inventories
