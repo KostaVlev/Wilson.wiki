@@ -34,7 +34,7 @@ The ***Projects*** module is managing the Company projects.
 
 The ***Inventory*** module provides way to manage the machines, tools and equipment which are in use.
 
-[Read more...](https://github.com/KostaVlev/Wilson/wiki/Inventory)
+[Read more...](https://github.com/KostaVlev/Wilson/wiki/Inventories)
 
 
 ## Scheduler
