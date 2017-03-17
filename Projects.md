@@ -7,6 +7,24 @@ The ***Projects*** module keeps organized all the company projects. To each ***P
 _***Project*** characteristics:_ 
 * **Name** - The project name. 
 * **Start Date** - When the projects starts.
+* **Start End** - When the projects is expected to end.
+* **Start Actual End Date** - When the projects actually was finished.
+* **Guarantee Period In Months** - When the projects guarantee period in months. The counting starts after the Actual end date.
+* **In Progress** - Is the project in progress.
+* **Manager** - The employee who is Project manager.
+* **Storehouse** - The project storehouse.
+* **Bills** - The project Bills.
+
+### Bill
+
+_***Bill*** characteristics:_ 
+* **Date** - When the bill is created. 
+* **Amount** - The bill amount.
+* **Html Content** - The bill as Html.
+* **Is Approved** - Is the bill approved by the Project manager.
+* **Is Accepted** - is the bill accepted by the customer.
+* **Project** - The related project.
+* **Storehouse Items** - The items _(materials or services)_ that are used in the work process on the project.
 
 
 ***
