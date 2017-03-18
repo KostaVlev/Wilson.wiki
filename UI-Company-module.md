@@ -12,7 +12,7 @@ After successful login the user is redirected to the system _Home_ screen where 
 
 ## Managing Inquiries
 
-The _Inquiries_ take the user to inquiries home screen. Where the Inquiries can browsed by customers, dates or assigned Employees, create new or edit old one.
+The _Inquiries_ takes the user to inquiries home screen. Where the Inquiries can browsed by customers, dates or assigned Employees, create new or edit old one.
 
 ![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/UI-Inquiries-Home.jpg)
 
