@@ -24,7 +24,20 @@ Edit Inquiry
 
 ![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/UI-Inquiries-Edit.jpg)
 
+## Managing Info Requests
 
+_Info Request_ can be added to _Inquiry_ by opening _Inquiries_ and pressing the **Edit** button. This will take the user to the _Info Request_ creating page.
+
+![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/UI-Request-Create.jpg)
+
+To review _Info Request_ the user can press the date in _Info Requests column_ in _Inquiries home screen_. This will take the user to the _Info Request_ view page.
+
+![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/UI-Request-View.jpg)
+
+
+The user is able to edit the _Info Request_.
+
+![](https://github.com/KostaVlev/Wilson/blob/master/Asstes/UI-Request-Edit.jpg)
 
 
 ***
